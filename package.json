@@ -1,0 +1,19 @@
+{
+  "name": "finance-calc",
+  "version": "1.0.0",
+  "description": "Simple FV calculator",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --verbose --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:43675/git/scott1700/finance-calc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
